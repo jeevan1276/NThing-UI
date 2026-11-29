@@ -1,0 +1,9 @@
+[Variables]
+App1Label=FILES
+App1Path=explorer.exe
+App2Label=TERM
+App2Path=wt.exe
+App3Label=WEB
+App3Path=https://google.com
+App4Label=SETS
+App4Path=ms-settings:
