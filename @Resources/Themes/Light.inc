@@ -1,8 +1,10 @@
+@Include=#@#Themes\Colors.inc
+
 [Variables]
-CardBg=F1F0F6
-CardBgAlt=FFFFFF
+AccentRed=#GlobalAccent#
+CardBg=#GlobalLight#
+CardBgAlt=#GlobalWhite#
 SubBg=D4D3D8
 TextPrimary=1B1C1D
 TextMuted=6E6E73
-AccentRed=E2201F
-TextOnAccent=FFFFFF
+TextOnAccent=#GlobalWhite#

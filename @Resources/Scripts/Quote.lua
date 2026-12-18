@@ -1,11 +1,12 @@
 function Initialize()
 
    CURRENTPATH = SKIN:GetVariable('CURRENTPATH')
+   DATAFILE = SELF:GetOption('DataFile', 'ListOfQuotes.txt')
    Quotes = {}
    Authors = {}
    i = 0
 
-   for line in io.lines(CURRENTPATH..'ListOfQuotes.txt') do
+   for line in io.lines(CURRENTPATH..DATAFILE) do
       if string.sub(line, 1, 7) == '<quote>' then
          i = i + 1
          Quotes[i] = string.sub(line, 8)

@@ -1,1 +1,7 @@
 @Resources/WeatherComJSONVariables.inc
+@Resources/Measures/*History.xml
+@Resources/Measures/*Events.xml
+*.rmskin
+Thumbs.db
+.DS_Store
+desktop.ini
